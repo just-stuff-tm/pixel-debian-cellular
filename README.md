@@ -28,7 +28,7 @@ git clone https://github.com/just-stuff-tm/pixel-debian-cellular.git
 cd pixel-debian-cellular
 
 chmod +x setup-host.sh
-./setup-host.sh
+./setup-host.shdcv hs vhc nsavnsjd ncv an iv in egjv  jm  gj em viv qei ajic jiqwe gjimeq vi jqe gmnqe fvkm qimemgjmjqeme vj qg mqjme bj kqe 
 ```
 
 - The script will automatically:  
